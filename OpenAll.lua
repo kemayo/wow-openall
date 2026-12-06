@@ -7,8 +7,10 @@ local baseInboxFrame_OnClick
 local doNothing = function() end
 
 -- Need to move OpenAllMail a little
--- <Anchor point="CENTER" relativePoint="BOTTOM" x="-21" y="114"/>
-OpenAllMail:SetPoint("CENTER", InboxFrame, "BOTTOM", -54, 114)
+-- Classic: <Anchor point="CENTER" relativePoint="BOTTOM" x="-21" y="114"/>
+-- Retail/Forever: <Anchor point="CENTER" relativePoint="BOTTOM" y="26"/>
+OpenAllMail:ClearAllPoints()
+OpenAllMail:SetPoint("TOPLEFT", InboxFrame, "TOPLEFT", 64, -30)
 OpenAllMail:SetWidth(80)
 
 local button = CreateFrame("Button", "OpenAllCashButton", InboxFrame, "UIPanelButtonTemplate")
